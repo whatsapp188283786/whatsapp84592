@@ -1,0 +1,141 @@
+
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Instruções de Acesso</title>
+  <style>
+    :root{
+      --card-max: 720px;
+      --radius: 18px;
+      --shadow: 0 10px 30px rgba(0,0,0,.08);
+      --text: #1f2937;
+      --muted: #6b7280;
+      --green: #10b981; /* tom “verde link” */
+      --btn-green: #16a34a; /* botão chamativo */
+      --btn-green-hover: #15803d;
+      --bg: #ffffff;
+    }
+    * { box-sizing: border-box; }
+    html, body {
+      height: 100%;
+      margin: 0;
+      background: var(--bg);
+      color: var(--text);
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      -webkit-font-smoothing: antialiased;
+      line-height: 1.5;
+    }
+
+    .wrap {
+      min-height: 100%;
+      display: grid;
+      place-items: center;
+      padding: 24px;
+    }
+
+    .card {
+      width: 100%;
+      max-width: var(--card-max);
+      background: #fff;
+      border-radius: var(--radius);
+      box-shadow: var(--shadow);
+      padding: 28px 26px;
+    }
+
+    h1 {
+      margin: 0 0 18px 0;
+      font-size: clamp(20px, 2.5vw, 24px);
+      font-weight: 700;
+      text-align: left;
+    }
+
+    .steps {
+      list-style: none;
+      padding: 0;
+      margin: 0 0 22px 0;
+      display: grid;
+      gap: 14px;
+    }
+
+    .step {
+      display: grid;
+      grid-template-columns: 40px 1fr;
+      align-items: start;
+      gap: 12px;
+      font-size: clamp(15px, 2.2vw, 17px);
+      color: var(--muted);
+    }
+
+    .num {
+      width: 34px;
+      height: 34px;
+      border-radius: 999px;
+      display: grid;
+      place-items: center;
+      border: 2px solid #e5e7eb;
+      font-weight: 700;
+      color: var(--text);
+    }
+
+    a.inline {
+      color: var(--green);
+      text-decoration: underline;
+      font-weight: 700;
+    }
+
+    .cta {
+      margin-top: 8px;
+      display: block;
+      width: 100%;
+      text-align: center;
+      font-weight: 800; /* negrito mais forte */
+      text-decoration: none;
+      background: var(--btn-green);
+      color: #fff;
+      padding: 16px 20px;
+      border-radius: 12px;
+      box-shadow: 0 8px 20px rgba(22, 163, 74, .35);
+      transition: transform .05s ease, background .2s ease, box-shadow .2s ease;
+      letter-spacing: .2px;
+    }
+    .cta:active { transform: translateY(1px); }
+    .cta:hover, .cta:focus-visible {
+      background: var(--btn-green-hover);
+      box-shadow: 0 10px 24px rgba(21, 128, 61, .45);
+      outline: none;
+    }
+  </style>
+</head>
+<body>
+  <main class="wrap">
+    <section class="card" role="region" aria-label="Instruções para acessar o link">
+      <h1>Para acessar o link, siga esses três passos simples:</h1>
+
+      <ol class="steps">
+        <li class="step">
+          <div class="num">1</div>
+          <div>Toque em “•••” no canto superior direito.</div>
+        </li>
+        <li class="step">
+          <div class="num">2</div>
+          <div>Depois toque em <span class="inline">“Abrir no navegador”</span>.</div>
+        </li>
+        <li class="step">
+          <div class="num">3</div>
+          <div>Agora aperte no botão <strong>“ENTRAR NO GRUPO”</strong>; você será redirecionado para nosso grupo!</div>
+        </li>
+      </ol>
+
+      <a
+        class="cta"
+        href="https://chat.whatsapp.com/LHbfkrITXHvICiDn8NnnLv?mode=ems_copy_t"
+        target="_blank"
+        rel="noopener"
+        aria-label="Entrar no grupo do WhatsApp"
+      >ENTRAR NO GRUPO</a>
+    </section>
+  </main>
+</body>
+</html>
